@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đức Tin & Trí Tuệ: Người Công Giáo Trong Môi Trường Học Thuật</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'faith-bg': '#F9F7F2',
+                        'faith-primary': '#8B2635',
+                        'faith-secondary': '#D4AF37',
+                        'faith-neutral': '#4A4A4A',
+                        'faith-accent': '#2C3E50',
+                        'faith-light': '#E8E4D9',
+                    },
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans antialiased text-faith-neutral bg-faith-bg flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-faith-light sticky top-0 z-50 shadow-sm/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center cursor-pointer" onclick="window.location.href='index.html'">
+                    <span class="text-2xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+                </div>
+                <!-- Links (Desktop) -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="dan-nhap.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Dẫn nhập</a>
+                    <a href="nen-tang.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Nền Tảng</a>
+                    <a href="khoa-hoc.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Khoa Học</a>
+                    <a href="boi-canh.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Bối Cảnh</a>
+                    <a href="muc-vu.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Mục Vụ</a>
+                    <a href="chung-ta.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Chứng Tá</a>
+                    <a href="tuong-lai.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Tương Lai</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-faith-primary text-xl p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-faith-light">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="dan-nhap.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Dẫn
+                    nhập</a>
+                <a href="nen-tang.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Nền
+                    Tảng</a>
+                <a href="khoa-hoc.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Khoa
+                    Học</a>
+                <a href="boi-canh.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Bối
+                    Cảnh</a>
+                <a href="muc-vu.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Mục
+                    Vụ</a>
+                <a href="chung-ta.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Chứng
+                    Tá</a>
+                <a href="tuong-lai.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Tương
+                    Lai</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-faith-bg relative overflow-hidden flex flex-col items-center justify-center min-h-[70vh] py-12">
+        <div class="absolute inset-4 md:inset-8 border-4 border-double border-faith-secondary/30 pointer-events-none">
+        </div>
+        <div class="absolute inset-6 md:inset-10 border border-faith-primary/10 pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-6 fade-on-scroll">
+            <div class="mb-3 text-faith-primary/80 opacity-90 transform hover:scale-110 transition duration-700">
+                <svg class="w-14 h-14 mx-auto drop-shadow-sm" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                </svg>
+            </div>
+
+            <h1
+                class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-faith-primary mb-2 leading-tight drop-shadow-md tracking-tight">
+                Đức Tin & Trí Tuệ
+            </h1>
+
+            <div class="flex items-center justify-center gap-6 my-4 opacity-60">
+                <span class="h-px w-16 md:w-32 bg-faith-primary"></span>
+                <span class="text-2xl text-faith-primary font-serif">❖</span>
+                <span class="h-px w-16 md:w-32 bg-faith-primary"></span>
+            </div>
+
+            <h2 class="text-lg md:text-2xl font-serif italic text-faith-neutral/90 mb-5 max-w-2xl mx-auto">
+                Hành Trình Làm Chứng Tá Của Người Công Giáo Trong Môi Trường Học Thuật Việt Nam
+            </h2>
+
+            <blockquote
+                class="text-base md:text-lg text-faith-neutral/80 italic font-light max-w-3xl mx-auto leading-relaxed border-l-0 pl-0">
+                "Đức tin và lý trí được ví như đôi cánh giúp tâm trí con người vươn cao lên trong sự chiêm nghiệm chân
+                lý."
+                <footer class="mt-2 text-sm font-semibold text-faith-primary not-italic">— Thánh Gioan Phaolô II (Fides
+                    et Ratio)</footer>
+            </blockquote>
+
+            <div class="mt-8 relative group">
+                <!-- Halo/Glow Effect -->
+                <div
+                    class="absolute -inset-1 bg-gradient-to-r from-faith-secondary via-[#F5E6BF] to-faith-secondary rounded-full opacity-30 blur-md group-hover:opacity-80 transition duration-1000 group-hover:duration-200">
+                </div>
+
+                <a href="dan-nhap.html"
+                    class="relative inline-flex items-center justify-center px-10 py-4 bg-faith-primary text-white font-serif font-bold tracking-widest uppercase rounded-full border border-faith-secondary/50 shadow-xl overflow-hidden active:scale-95 transition-all duration-300">
+
+                    <!-- Light Sweep Animation -->
+                    <span
+                        class="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-in-out"></span>
+
+                    <!-- Button Text & Icon -->
+                    <span class="relative z-10 flex items-center">
+                        Khám Phá Nội Dung
+                        <svg class="w-5 h-5 ml-3 text-faith-secondary group-hover:text-white transition-colors"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+    <footer class="bg-white border-t border-faith-light py-10">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="mb-4">
+                <span class="text-xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+            </div>
+
+            <p class="text-xs text-gray-400">© 2026 Sống và làm chứng Đức tin trong môi trường học thuật.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

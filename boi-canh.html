@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bối Cảnh Học Thuật - Đức Tin & Trí Tuệ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'faith-bg': '#F9F7F2',
+                        'faith-primary': '#8B2635',
+                        'faith-secondary': '#D4AF37',
+                        'faith-neutral': '#4A4A4A',
+                        'faith-accent': '#2C3E50',
+                        'faith-light': '#E8E4D9',
+                    },
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans antialiased text-faith-neutral bg-faith-bg flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-faith-light sticky top-0 z-50 shadow-sm/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center cursor-pointer" onclick="window.location.href='index.html'">
+                    <span class="text-2xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="dan-nhap.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Dẫn nhập</a>
+                    <a href="nen-tang.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Nền Tảng</a>
+                    <a href="khoa-hoc.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Khoa Học</a>
+                    <a href="boi-canh.html" class="text-faith-primary font-bold transition text-sm">Bối Cảnh</a>
+                    <a href="muc-vu.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Mục Vụ</a>
+                    <a href="chung-ta.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Chứng Tá</a>
+                    <a href="tuong-lai.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Tương Lai</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-faith-primary text-xl p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-faith-light">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="dan-nhap.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Dẫn
+                    nhập</a>
+                <a href="nen-tang.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Nền
+                    Tảng</a>
+                <a href="khoa-hoc.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Khoa
+                    Học</a>
+                <a href="boi-canh.html"
+                    class="block px-3 py-2 text-base font-bold text-faith-primary bg-faith-bg rounded-md">Bối Cảnh</a>
+                <a href="muc-vu.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Mục
+                    Vụ</a>
+                <a href="chung-ta.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Chứng
+                    Tá</a>
+                <a href="tuong-lai.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Tương
+                    Lai</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-white border-b border-faith-light py-6 shadow-sm/30">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="text-faith-secondary text-xl font-serif font-bold mb-1">IV</div>
+            <h1 class="text-2xl md:text-3xl font-serif font-bold text-faith-primary mb-2">Bối Cảnh Học Thuật Việt Nam
+            </h1>
+            <p class="text-sm text-faith-neutral/80 max-w-2xl mx-auto">Thách đố và cơ hội cho sinh viên Công giáo trong
+                môi trường đại học hiện đại</p>
+            <div class="flex items-center justify-center gap-3 mt-3 opacity-40">
+                <span class="h-px w-8 bg-faith-primary"></span>
+                <span class="text-faith-secondary text-xs">✦</span>
+                <span class="h-px w-8 bg-faith-primary"></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12 flex-grow">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Sidebar Table of Contents -->
+            <aside class="lg:w-64 shrink-0">
+                <nav class="lg:sticky lg:top-24 bg-white p-6 rounded-lg border border-faith-light shadow-sm">
+                    <h4 class="text-sm font-bold text-faith-accent uppercase tracking-wider mb-4">Nội Dung</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#section-stats"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Thống Kê Giáo Hội
+                            </a></li>
+                        <li><a href="#section-challenges"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Ba Thách Đố Chính
+                            </a></li>
+                        <li><a href="#section-opportunities"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Cơ Hội Giữa Thách Đố
+                            </a></li>
+                        <li><a href="#section-network"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Mạng Lưới Giáo Dục
+                            </a></li>
+                        <li><a href="#section-references"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Tài Liệu Tham Khảo
+                            </a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="flex-1 fade-on-scroll">
+
+                <!-- Church in Vietnam Statistics -->
+                <div class="bg-faith-primary text-white p-8 rounded-lg mb-10">
+                    <h3 id="section-stats" class="text-xl font-bold mb-6 text-center">Giáo Hội Công Giáo Tại Việt Nam
+                    </h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                        <div>
+                            <div class="text-3xl font-bold text-faith-secondary">7,2</div>
+                            <div class="text-xs text-white/70">Triệu giáo dân (7,21%)</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-faith-secondary">27</div>
+                            <div class="text-xs text-white/70">Giáo phận (3 Tổng GP)</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-faith-secondary">2.668</div>
+                            <div class="text-xs text-white/70">Linh mục</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-faith-secondary">2.228</div>
+                            <div class="text-xs text-white/70">Giáo xứ</div>
+                        </div>
+                    </div>
+                    <p class="text-center text-white/60 text-xs mt-4">Nguồn: Niên giám Thống kê Giáo hội 2022</p>
+                </div>
+
+                <!-- Introduction -->
+                <div class="prose prose-lg text-faith-neutral leading-relaxed mb-10">
+                    <p
+                        class="first-letter:text-5xl first-letter:font-serif first-letter:text-faith-primary first-letter:float-left first-letter:mr-3">
+                        Sinh viên Công giáo Việt Nam phải đối diện với những thách đố đặc thù khi bước vào môi trường
+                        đại
+                        học. Khác với nhiều quốc gia phương Tây, bối cảnh giáo dục tại Việt Nam mang những đặc điểm
+                        riêng
+                        biệt cả về ý thức hệ lẫn văn hóa, đòi hỏi sự chuẩn bị kỹ lưỡng về mặt tri thức và thiêng liêng.
+                    </p>
+                </div>
+
+                <!-- Education Statistics -->
+                <div class="grid md:grid-cols-3 gap-4 mb-10">
+                    <div class="stat-box">
+                        <div class="stat-number">2,3</div>
+                        <div class="stat-label">Triệu sinh viên đại học (2024)</div>
+                        <p class="text-xs text-gray-500 mt-2">Tăng 37% so với 2019</p>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label">Triệu học sinh các cấp</div>
+                        <p class="text-xs text-gray-500 mt-2">Năm học 2024-2025</p>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">1.500+</div>
+                        <div class="stat-label">Trường mầm non Công giáo</div>
+                        <p class="text-xs text-gray-500 mt-2">Do các dòng tu quản lý</p>
+                    </div>
+                </div>
+
+                <!-- Three Challenges -->
+                <h3 id="section-challenges" class="text-2xl font-serif font-bold text-faith-accent mb-6">Ba Thách Đố
+                    Chính</h3>
+
+                <div class="space-y-6 mb-10">
+                    <!-- Challenge 1 -->
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-faith-primary">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 bg-faith-primary text-white rounded-full flex items-center justify-center font-bold text-xl shrink-0">
+                                1</div>
+                            <div>
+                                <h4 class="text-lg font-bold text-faith-accent mb-2">Xung Đột Thế Giới Quan</h4>
+                                <p class="text-sm leading-relaxed mb-3">
+                                    Sinh viên phải đối diện với các môn học triết học duy vật biện chứng (<em>Triết học
+                                        Mác-Lênin</em>) như là môn bắt buộc, phủ nhận chiều kích siêu nhiên và tôn giáo.
+                                    Điều này dễ dẫn đến:
+                                </p>
+                                <ul class="text-sm space-y-1 list-disc ml-5 marker:text-faith-secondary">
+                                    <li><strong>Lối sống "nhị nguyên"</strong>: Tách biệt đức tin khỏi học thuật, "để
+                                        đức
+                                        tin ở nhà" khi đến lớp</li>
+                                    <li><strong>Khủng hoảng đức tin</strong>: Hoang mang trước các chất vấn, thiếu công
+                                        cụ
+                                        thần học biện minh</li>
+                                    <li><strong>Thỏa hiệp</strong>: Dần dần xa rời thực hành đức tin vì áp lực môi
+                                        trường
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Challenge 2 -->
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-faith-secondary">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 bg-faith-secondary text-white rounded-full flex items-center justify-center font-bold text-xl shrink-0">
+                                2</div>
+                            <div>
+                                <h4 class="text-lg font-bold text-faith-accent mb-2">Sốc Văn Hóa & Đô Thị Hóa</h4>
+                                <p class="text-sm leading-relaxed mb-3">
+                                    Chuyển từ "lũy tre làng" toàn tòng ra đô thị đa văn hóa, sinh viên mất đi sự bao bọc
+                                    của
+                                    gia đình và xứ đạo. Sự tự do đột ngột có thể dẫn đến:
+                                </p>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <div class="bg-faith-bg/50 p-3 rounded text-sm">
+                                        <strong class="text-faith-primary">Mất kết nối cộng đoàn</strong>
+                                        <p class="text-xs mt-1">Không tìm được nhà thờ, thiếu nhóm sinh viên Công giáo
+                                        </p>
+                                    </div>
+                                    <div class="bg-faith-bg/50 p-3 rounded text-sm">
+                                        <strong class="text-faith-primary">Áp lực đồng trang lứa</strong>
+                                        <p class="text-xs mt-1">Bị "lạc lõng" khi thực hành đạo trong nhóm bạn</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Challenge 3 -->
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-red-500">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 bg-red-500 text-white rounded-full flex items-center justify-center font-bold text-xl shrink-0">
+                                3</div>
+                            <div>
+                                <h4 class="text-lg font-bold text-faith-accent mb-2">"Văn Hóa Sự Chết" & Chủ Nghĩa Thực
+                                    Dụng
+                                </h4>
+                                <p class="text-sm leading-relaxed mb-3">
+                                    Nạn phá thai, sống thử trước hôn nhân, và chủ nghĩa tiêu thụ đang xâm nhập mạnh mẽ
+                                    học
+                                    đường, đặc biệt trong bối cảnh thiếu giáo dục giới tính lành mạnh.
+                                </p>
+                                <div class="grid md:grid-cols-3 gap-3 text-center">
+                                    <div class="bg-red-50 p-3 rounded">
+                                        <div class="text-xl font-bold text-red-600">300K-1,6M</div>
+                                        <div class="text-xs">Ca phá thai/năm</div>
+                                    </div>
+                                    <div class="bg-red-50 p-3 rounded">
+                                        <div class="text-xl font-bold text-red-600">60-70%</div>
+                                        <div class="text-xs">Ở tuổi 15-19</div>
+                                    </div>
+                                    <div class="bg-red-50 p-3 rounded">
+                                        <div class="text-xl font-bold text-red-600">Thứ 2</div>
+                                        <div class="text-xs">Thế giới về tỷ lệ</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Opportunities -->
+                <div class="bg-faith-accent text-white p-8 rounded-lg mb-10">
+                    <h3 id="section-opportunities" class="text-xl font-bold mb-4 text-center">Cơ Hội Giữa Thách Đố</h3>
+                    <p class="text-white/90 text-center mb-6 max-w-2xl mx-auto">
+                        Chính bối cảnh này cũng mở ra những cơ hội để làm chứng đức tin và trở nên "men trong bột":
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="bg-white/10 p-4 rounded text-center">
+                            <div class="text-3xl mb-2">🎓</div>
+                            <h4 class="font-bold text-faith-secondary mb-2">Đối Thoại Tri Thức</h4>
+                            <p class="text-xs text-white/80">Môi trường học thuật tạo điều kiện để giới thiệu đức tin
+                                một
+                                cách lý tính</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded text-center">
+                            <div class="text-3xl mb-2">🤝</div>
+                            <h4 class="font-bold text-faith-secondary mb-2">Xây Dựng Mạng Lưới</h4>
+                            <p class="text-xs text-white/80">Kết nối sinh viên và giảng viên Công giáo, tạo cộng đoàn hỗ
+                                trợ
+                            </p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded text-center">
+                            <div class="text-3xl mb-2">🌟</div>
+                            <h4 class="font-bold text-faith-secondary mb-2">Làm Chứng Bằng Đời Sống</h4>
+                            <p class="text-xs text-white/80">Chứng tá qua sự trung thực, bác ái và phục vụ cộng đồng</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Catholic Education Network -->
+                <div class="bg-white p-6 rounded-lg border border-faith-light mb-10">
+                    <h3 id="section-network" class="text-xl font-serif font-bold text-faith-accent mb-4">Mạng Lưới Giáo
+                        Dục Công Giáo Tại
+                        Việt
+                        Nam</h3>
+                    <p class="text-sm mb-4">
+                        Dù không được phép mở trường tư thục chính thức, Giáo hội Công giáo vẫn duy trì mạng lưới giáo
+                        dục
+                        rộng khắp thông qua các dòng tu:
+                    </p>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-faith-bg/50 p-4 rounded">
+                            <h4 class="font-bold text-faith-primary mb-2">Giáo Dục Mầm Non</h4>
+                            <ul class="text-sm space-y-1 list-disc ml-5 marker:text-faith-secondary">
+                                <li>1.500+ trường mầm non do các nữ tu quản lý</li>
+                                <li>~50 lớp học tình thương</li>
+                                <li>Gần 50% trung tâm dạy nghề cho thanh thiếu niên</li>
+                            </ul>
+                        </div>
+                        <div class="bg-faith-bg/50 p-4 rounded">
+                            <h4 class="font-bold text-faith-primary mb-2">Giáo Dục Đại Học</h4>
+                            <ul class="text-sm space-y-1 list-disc ml-5 marker:text-faith-secondary">
+                                <li>Học viện Thánh Giuse (Dòng Tên) – được công nhận 2023</li>
+                                <li>Các Đại Chủng viện (7 cơ sở)</li>
+                                <li>Học viện các Dòng tu</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quote -->
+                <blockquote class="mb-10">
+                    "Chính trong những thử thách mà đức tin được thanh luyện và đức ái được trui rèn. Môi trường học
+                    thuật
+                    là nơi người trẻ Công giáo học cách 'tính sổ niềm hy vọng' (1 Pr 3:15)."
+                    <footer class="text-sm mt-2 not-italic text-faith-primary">— Thư Mục vụ HĐGMVN 2023</footer>
+                </blockquote>
+
+                <!-- References Section -->
+                <section id="section-references" class="references-section mt-12">
+                    <h3 class="text-xl font-serif font-bold text-faith-primary mb-6">Tài liệu tham khảo</h3>
+                    <div class="space-y-3">
+                        <p class="apa-reference">
+                            AsiaNews. (2019). Vietnam's Catholics support education for the disadvantaged.
+                            <em>AsiaNews</em>.
+                            Truy cập từ https://www.asianews.it/
+                        </p>
+                        <p class="apa-reference">
+                            Bộ Giáo dục và Đào tạo. (2024). <em>Báo cáo thống kê giáo dục năm học 2024-2025</em>. Hà
+                            Nội.
+                        </p>
+                        <p class="apa-reference">
+                            Hội đồng Giám mục Việt Nam [HĐGMVN]. (2023). <em>Thư Mục vụ năm 2023</em>. Hà Nội.
+                        </p>
+                        <p class="apa-reference">
+                            Trần Sĩ Tín. (2022). Sinh viên Công giáo trong môi trường đại học Việt Nam. <em>Tạp chí
+                                Nghiên
+                                cứu Tôn giáo</em>, 15(2), 45-67.
+                        </p>
+                        <p class="apa-reference">
+                            Wikipedia. (2024). Catholic Church in Vietnam. Truy cập từ https://en.wikipedia.org/
+                        </p>
+                    </div>
+                </section>
+
+                <div class="mt-12 flex justify-between">
+                    <a href="khoa-hoc.html"
+                        class="inline-flex items-center px-6 py-3 border border-gray-300 shadow-sm text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 transition">
+                        ← Quay lại
+                    </a>
+                    <a href="muc-vu.html"
+                        class="group inline-flex items-center px-6 py-3 border border-faith-primary text-base font-medium rounded-md text-faith-primary bg-white hover:bg-faith-primary hover:text-white transition">
+                        Tiếp theo: Mục Vụ & Hỗ Trợ
+                        <svg class="ml-2 w-5 h-5 group-hover:translate-x-1 transition" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-faith-light py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="mb-4">
+                <span class="text-xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+            </div>
+            <p class="text-xs text-gray-400">© 2026 Sống và làm chứng Đức tin trong môi trường học thuật.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

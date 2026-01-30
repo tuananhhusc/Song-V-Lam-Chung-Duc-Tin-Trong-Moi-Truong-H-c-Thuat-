@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tương Lai - Đức Tin & Trí Tuệ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'faith-bg': '#F9F7F2',
+                        'faith-primary': '#8B2635',
+                        'faith-secondary': '#D4AF37',
+                        'faith-neutral': '#4A4A4A',
+                        'faith-accent': '#2C3E50',
+                        'faith-light': '#E8E4D9',
+                    },
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans antialiased text-faith-neutral bg-faith-bg flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-faith-light sticky top-0 z-50 shadow-sm/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center cursor-pointer" onclick="window.location.href='index.html'">
+                    <span class="text-2xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="dan-nhap.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Dẫn nhập</a>
+                    <a href="nen-tang.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Nền Tảng</a>
+                    <a href="khoa-hoc.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Khoa Học</a>
+                    <a href="boi-canh.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Bối Cảnh</a>
+                    <a href="muc-vu.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Mục Vụ</a>
+                    <a href="chung-ta.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Chứng Tá</a>
+                    <a href="tuong-lai.html" class="text-faith-primary font-bold transition text-sm">Tương Lai</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-faith-primary text-xl p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-faith-light">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="dan-nhap.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Dẫn
+                    nhập</a>
+                <a href="nen-tang.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Nền
+                    Tảng</a>
+                <a href="khoa-hoc.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Khoa
+                    Học</a>
+                <a href="boi-canh.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Bối
+                    Cảnh</a>
+                <a href="muc-vu.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Mục
+                    Vụ</a>
+                <a href="chung-ta.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Chứng
+                    Tá</a>
+                <a href="tuong-lai.html"
+                    class="block px-3 py-2 text-base font-bold text-faith-primary bg-faith-bg rounded-md">Tương Lai</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-white border-b border-faith-light py-6 shadow-sm/30">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="text-faith-secondary text-xl font-serif font-bold mb-1">VII</div>
+            <h1 class="text-2xl md:text-3xl font-serif font-bold text-faith-primary mb-2">Hướng Tới Tương Lai</h1>
+            <p class="text-sm text-faith-neutral/80 max-w-2xl mx-auto">Sứ mạng môn đệ thừa sai trong kỷ nguyên số và Năm
+                Thánh Hy Vọng 2025</p>
+            <div class="flex items-center justify-center gap-3 mt-3 opacity-40">
+                <span class="h-px w-8 bg-faith-primary"></span>
+                <span class="text-faith-secondary text-xs">✦</span>
+                <span class="h-px w-8 bg-faith-primary"></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12 flex-grow">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Sidebar Table of Contents -->
+            <aside class="lg:w-64 shrink-0">
+                <nav class="lg:sticky lg:top-24 bg-white p-6 rounded-lg border border-faith-light shadow-sm">
+                    <h4 class="text-sm font-bold text-faith-accent uppercase tracking-wider mb-4">Nội Dung</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#section-jubilee"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Năm Thánh Hy Vọng
+                            </a></li>
+                        <li><a href="#section-carlo"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Carlo Acutis
+                            </a></li>
+                        <li><a href="#section-directions"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Hai Định Hướng Chính
+                            </a></li>
+                        <li><a href="#section-ai"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Đạo Đức AI
+                            </a></li>
+                        <li><a href="#section-recommendations"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Khuyến Nghị
+                            </a></li>
+                        <li><a href="#section-references"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Tài Liệu Tham Khảo
+                            </a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="flex-1 fade-on-scroll">
+
+                <!-- Opening Quote -->
+                <blockquote class="text-center border-l-0 bg-faith-primary/5 p-8 rounded-lg mb-10">
+                    <p class="text-xl font-serif italic text-faith-accent leading-relaxed">
+                        "Anh em hãy đi khắp thế gian, loan báo Tin Mừng cho mọi loài thọ tạo."
+                    </p>
+                    <footer class="text-sm mt-4 not-italic text-faith-primary font-medium">
+                        — Mc 16:15
+                    </footer>
+                </blockquote>
+
+                <!-- Introduction -->
+                <div class="prose prose-lg text-faith-neutral leading-relaxed mb-10">
+                    <p
+                        class="first-letter:text-5xl first-letter:font-serif first-letter:text-faith-primary first-letter:float-left first-letter:mr-3">
+                        Năm 2025 được Giáo hội Công giáo hoàn vũ chọn là <strong>Năm Thánh Hy Vọng</strong> (<em>Jubilee
+                            of
+                            Hope</em>) do Đức Giáo hoàng Phanxicô công bố qua Tông sắc <em>Spes Non Confundit</em>. Hội
+                        đồng
+                        Giám mục Việt Nam cũng xác định chủ đề mục vụ 2024-2025 là <em>"Giáo hội hiệp hành trong sứ
+                            vụ"</em>.
+                        Đây là thời điểm đặc biệt để cộng đồng tri thức Công giáo định hướng tương lai.
+                    </p>
+                </div>
+
+                <!-- Year of Hope Banner -->
+                <div class="bg-gradient-to-r from-faith-primary to-faith-accent text-white p-8 rounded-lg mb-10">
+                    <div class="text-center mb-6">
+                        <div class="text-5xl font-bold text-faith-secondary mb-2">2025</div>
+                        <h3 id="section-jubilee" class="text-2xl font-bold">Năm Thánh Hy Vọng</h3>
+                        <p class="text-white/80 mt-2 italic">"Những Người Lữ Hành của Hy Vọng"</p>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4 text-center">
+                        <div class="bg-white/10 p-4 rounded">
+                            <div class="text-faith-secondary font-bold mb-1">Hy Vọng Cá Nhân</div>
+                            <p class="text-xs text-white/80">Đổi mới đời sống đức tin và hoán cải nội tâm</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded">
+                            <div class="text-faith-secondary font-bold mb-1">Hy Vọng Cộng Đoàn</div>
+                            <p class="text-xs text-white/80">Xây dựng Giáo hội hiệp hành, đồng hành cùng nhau</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded">
+                            <div class="text-faith-secondary font-bold mb-1">Hy Vọng Cho Thế Giới</div>
+                            <p class="text-xs text-white/80">Phục vụ hòa bình, công lý và chăm sóc thọ tạo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blessed Carlo Acutis -->
+                <div class="bg-white p-6 rounded-lg border border-faith-light mb-10">
+                    <div class="flex flex-col md:flex-row gap-6">
+                        <div class="md:w-1/4 text-center">
+                            <div
+                                class="w-24 h-24 mx-auto bg-gradient-to-br from-blue-100 to-faith-primary/20 rounded-full flex items-center justify-center text-5xl">
+                                🙏</div>
+                            <div class="mt-3 text-sm font-bold text-faith-primary">Chân Phước</div>
+                            <div class="text-xs text-gray-500">Sắp được phong Thánh (2025)</div>
+                        </div>
+                        <div class="md:w-3/4">
+                            <h3 id="section-carlo" class="text-xl font-serif font-bold text-faith-accent mb-2">Carlo
+                                Acutis (1991-2006)
+                            </h3>
+                            <blockquote
+                                class="border-l-4 border-faith-secondary pl-4 italic text-sm mb-4 text-faith-neutral">
+                                "Tất cả mọi người sinh ra đều là bản gốc, nhưng nhiều người chết đi như bản sao."
+                            </blockquote>
+                            <p class="text-sm leading-relaxed mb-3">
+                                Thiếu niên người Ý được phong Chân phước năm 2020, nổi tiếng với việc sử dụng Internet
+                                để
+                                truyền bá đức tin Công giáo. Carlo lập trang web về các Phép lạ Thánh Thể trên toàn thế
+                                giới, trở thành mẫu gương cho thế hệ "digital native" về cách thánh hóa không gian số.
+                            </p>
+                            <div class="grid grid-cols-3 gap-2 text-center text-xs">
+                                <div class="bg-faith-bg/50 p-2 rounded">
+                                    <div class="font-bold text-faith-primary">15 tuổi</div>
+                                    <div>Qua đời vì bệnh bạch cầu</div>
+                                </div>
+                                <div class="bg-faith-bg/50 p-2 rounded">
+                                    <div class="font-bold text-faith-primary">2020</div>
+                                    <div>Phong Chân phước</div>
+                                </div>
+                                <div class="bg-faith-bg/50 p-2 rounded">
+                                    <div class="font-bold text-faith-primary">2025</div>
+                                    <div>Dự kiến phong Thánh</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Two Key Directions -->
+                <h3 id="section-directions" class="text-2xl font-serif font-bold text-faith-accent mb-6">Hai Định Hướng
+                    Chính</h3>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-10">
+                    <!-- Direction 1 -->
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-faith-primary">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="text-3xl">🌏</div>
+                            <h4 class="font-bold text-faith-primary text-lg">Đối Thoại Văn Hóa</h4>
+                        </div>
+                        <p class="text-sm leading-relaxed mb-4">
+                            Thấm nhập đức tin vào văn hóa (<em>Inculturation</em>). Đưa giá trị Tin Mừng – Sự thật, Công
+                            lý,
+                            Tình yêu – vào nghiên cứu khoa học, nghệ thuật, văn chương và các diễn đàn xã hội.
+                        </p>
+                        <ul class="text-sm space-y-2 list-disc ml-5 marker:text-faith-secondary">
+                            <li>Nghiên cứu học thuật có trách nhiệm đạo đức</li>
+                            <li>Đóng góp cho các vấn đề xã hội: môi trường, công lý, hòa bình</li>
+                            <li>Đối thoại liên tôn và liên văn hóa</li>
+                        </ul>
+                    </div>
+
+                    <!-- Direction 2 -->
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-faith-secondary">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="text-3xl">💻</div>
+                            <h4 class="font-bold text-faith-accent text-lg">Làm Chủ Công Nghệ</h4>
+                        </div>
+                        <p class="text-sm leading-relaxed mb-4">
+                            Theo gương Chân phước Carlo Acutis, thánh hóa không gian mạng. Sử dụng công nghệ để phục vụ
+                            và
+                            lan tỏa sự thật, không làm nô lệ cho nó.
+                        </p>
+                        <ul class="text-sm space-y-2 list-disc ml-5 marker:text-faith-secondary">
+                            <li>Đạo đức AI và công nghệ mới</li>
+                            <li>Truyền thông số cho đức tin</li>
+                            <li>Bảo vệ phẩm giá con người trong thời đại số</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- AI Ethics -->
+                <div class="bg-faith-accent text-white p-8 rounded-lg mb-10">
+                    <h3 id="section-ai" class="text-xl font-bold mb-4 text-center">Đạo Đức Trí Tuệ Nhân Tạo (AI)</h3>
+                    <p class="text-white/90 text-center mb-6 max-w-2xl mx-auto">
+                        Giáo hội đã lên tiếng về đạo đức AI qua tài liệu <em>Rome Call for AI Ethics</em> (2020), kêu
+                        gọi
+                        phát triển AI lấy con người làm trung tâm:
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="bg-white/10 p-4 rounded text-center">
+                            <div class="text-faith-secondary font-bold mb-2">Minh bạch</div>
+                            <p class="text-xs text-white/80">AI phải có thể giải thích được, không phải "hộp đen"</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded text-center">
+                            <div class="text-faith-secondary font-bold mb-2">Trách nhiệm</div>
+                            <p class="text-xs text-white/80">Con người phải chịu trách nhiệm về các quyết định của AI
+                            </p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded text-center">
+                            <div class="text-faith-secondary font-bold mb-2">Công bằng</div>
+                            <p class="text-xs text-white/80">AI phải phục vụ tất cả mọi người, không tạo thêm bất bình
+                                đẳng
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recommendations -->
+                <div class="bg-white p-6 rounded-lg border border-faith-light mb-10">
+                    <h3 id="section-recommendations" class="text-xl font-serif font-bold text-faith-accent mb-4">Khuyến
+                        Nghị Thực Hành</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-bold text-faith-primary mb-3">Cho Sinh Viên</h4>
+                            <ul class="text-sm space-y-2 list-disc ml-5 marker:text-faith-secondary">
+                                <li>Nắm vững nền tảng thần học biện minh</li>
+                                <li>Tham gia tích cực SVCG và cộng đoàn</li>
+                                <li>Phát triển "thói quen tốt" (<em>habitus</em>) qua Linh Thao</li>
+                                <li>Sử dụng công nghệ có ý thức và trách nhiệm</li>
+                                <li>Làm chứng bằng đời sống trung thực và bác ái</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-faith-primary mb-3">Cho Cơ Sở Mục Vụ</h4>
+                            <ul class="text-sm space-y-2 list-disc ml-5 marker:text-faith-secondary">
+                                <li>Đầu tư đào tạo nhân bản và tri thức</li>
+                                <li>Cập nhật phương pháp mục vụ cho Gen Z</li>
+                                <li>Tích hợp công nghệ (AI, ứng dụng di động)</li>
+                                <li>Xây dựng mạng lưới alumni Công giáo</li>
+                                <li>Đối thoại liên ngành và liên dòng</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conclusion -->
+                <div class="bg-faith-primary/5 p-8 rounded-lg mb-10">
+                    <h3 class="text-xl font-serif font-bold text-faith-primary mb-4 text-center">Kết Luận</h3>
+                    <p class="text-center max-w-2xl mx-auto leading-relaxed">
+                        Sống và làm chứng Đức tin trong môi trường học thuật là một sứ mạng đầy thách đố nhưng cũng vô
+                        cùng
+                        phong phú. Với nền tảng thần học vững chắc, sự hỗ trợ của cộng đoàn, và tinh thần dấn thân phục
+                        vụ,
+                        người trí thức Công giáo có thể trở thành <strong>"muối của đất"</strong> và <strong>"ánh sáng
+                            cho
+                            trần gian"</strong> (Mt 5:13-14), góp phần xây dựng một xã hội công bằng, nhân ái và phát
+                        triển
+                        bền vững.
+                    </p>
+                </div>
+
+                <!-- Final Quote -->
+                <blockquote class="mb-10">
+                    "Đừng sợ! Hãy mở rộng cửa cho Chúa Kitô!"
+                    <footer class="text-sm mt-2 not-italic text-faith-primary">— Thánh Gioan Phaolô II, Lễ đăng quang
+                        1978
+                    </footer>
+                </blockquote>
+
+                <!-- References Section -->
+                <section id="section-references" class="references-section mt-12">
+                    <h3 class="text-xl font-serif font-bold text-faith-primary mb-6">Tài liệu tham khảo</h3>
+                    <div class="space-y-3">
+                        <p class="apa-reference">
+                            Hội đồng Giám mục Việt Nam [HĐGMVN]. (2024). <em>Thư Mục vụ năm 2024-2025: Giáo hội hiệp
+                                hành
+                                trong sứ vụ</em>. Hà Nội.
+                        </p>
+                        <p class="apa-reference">
+                            Phanxicô. (2024). <em>Spes Non Confundit</em> [Tông sắc công bố Năm Thánh 2025]. Vatican:
+                            Libreria Editrice Vaticana.
+                        </p>
+                        <p class="apa-reference">
+                            Pontifical Academy for Life. (2020). <em>Rome Call for AI Ethics</em>. Vatican.
+                        </p>
+                        <p class="apa-reference">
+                            Vatican. (2020). <em>Beatification of Carlo Acutis</em>. Truy cập từ https://www.vatican.va/
+                        </p>
+                    </div>
+                </section>
+
+                <div class="mt-12 flex justify-between">
+                    <a href="chung-ta.html"
+                        class="inline-flex items-center px-6 py-3 border border-gray-300 shadow-sm text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 transition">
+                        ← Quay lại
+                    </a>
+                    <a href="index.html"
+                        class="group inline-flex items-center px-6 py-3 border border-faith-primary text-base font-medium rounded-md text-white bg-faith-primary hover:bg-faith-primary/90 transition">
+                        Về Trang Chủ
+                        <svg class="ml-2 w-5 h-5 group-hover:translate-x-1 transition" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                        </svg>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-faith-light py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="mb-4">
+                <span class="text-xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+            </div>
+            <p class="text-xs text-gray-400">© 2026 Sống và làm chứng Đức tin trong môi trường học thuật.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

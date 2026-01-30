@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dẫn Nhập - Đức Tin & Trí Tuệ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'faith-bg': '#F9F7F2',
+                        'faith-primary': '#8B2635',
+                        'faith-secondary': '#D4AF37',
+                        'faith-neutral': '#4A4A4A',
+                        'faith-accent': '#2C3E50',
+                        'faith-light': '#E8E4D9',
+                    },
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans antialiased text-faith-neutral bg-faith-bg flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-faith-light sticky top-0 z-50 shadow-sm/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center cursor-pointer" onclick="window.location.href='index.html'">
+                    <span class="text-2xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+                </div>
+                <!-- Links (Desktop) -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="dan-nhap.html" class="text-faith-primary font-bold transition text-sm">Dẫn nhập</a>
+                    <a href="nen-tang.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Nền Tảng</a>
+                    <a href="khoa-hoc.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Khoa Học</a>
+                    <a href="boi-canh.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Bối Cảnh</a>
+                    <a href="muc-vu.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Mục Vụ</a>
+                    <a href="chung-ta.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Chứng Tá</a>
+                    <a href="tuong-lai.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Tương Lai</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-faith-primary text-xl p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-faith-light">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="dan-nhap.html"
+                    class="block px-3 py-2 text-base font-bold text-faith-primary bg-faith-bg rounded-md">Dẫn nhập</a>
+                <a href="nen-tang.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Nền
+                    Tảng</a>
+                <a href="khoa-hoc.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Khoa
+                    Học</a>
+                <a href="boi-canh.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Bối
+                    Cảnh</a>
+                <a href="muc-vu.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Mục
+                    Vụ</a>
+                <a href="chung-ta.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Chứng
+                    Tá</a>
+                <a href="tuong-lai.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Tương
+                    Lai</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-white border-b border-faith-light py-6 shadow-sm/30">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="text-faith-secondary text-xl font-serif font-bold mb-1">I</div>
+            <h1 class="text-2xl md:text-3xl font-serif font-bold text-faith-primary mb-2">Dẫn Nhập</h1>
+            <p class="text-sm text-faith-neutral/80 max-w-2xl mx-auto">Đặt vấn đề và mục tiêu nghiên cứu trong bối cảnh
+                giáo dục Việt Nam</p>
+            <div class="flex items-center justify-center gap-3 mt-3 opacity-40">
+                <span class="h-px w-8 bg-faith-primary"></span>
+                <span class="text-faith-secondary text-xs">✦</span>
+                <span class="h-px w-8 bg-faith-primary"></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12 flex-grow">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Sidebar Table of Contents -->
+            <aside class="lg:w-64 shrink-0">
+                <nav class="lg:sticky lg:top-24 bg-white p-6 rounded-lg border border-faith-light shadow-sm">
+                    <h4 class="text-sm font-bold text-faith-accent uppercase tracking-wider mb-4">Nội Dung</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#section-abstract"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Tóm Tắt
+                            </a></li>
+                        <li><a href="#section-context"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Bối Cảnh Lịch Sử
+                            </a></li>
+                        <li><a href="#section-objectives"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Mục Tiêu Nghiên Cứu
+                            </a></li>
+                        <li><a href="#section-methodology"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Phương Pháp Tiếp Cận
+                            </a></li>
+                        <li><a href="#section-references"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Tài Liệu Tham Khảo
+                            </a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="flex-1 fade-on-scroll">
+
+                <!-- Abstract Box -->
+                <div id="section-abstract" class="bg-white p-6 rounded-lg border border-faith-light mb-8 shadow-sm">
+                    <h3 class="text-sm font-bold text-faith-primary uppercase tracking-wider mb-3">Tóm tắt</h3>
+                    <p class="text-faith-neutral text-sm leading-relaxed italic">
+                        Báo cáo này khảo sát mối quan hệ giữa Đức tin (<em>Fides</em>) và Lý trí (<em>Ratio</em>) trong
+                        bối
+                        cảnh giáo dục đại học Việt Nam, nơi hơn 7,2 triệu người Công giáo đang đối diện với những thách
+                        đố
+                        đặc thù khi sống và làm chứng đức tin trong môi trường học thuật hiện đại.
+                    </p>
+                </div>
+
+                <div id="section-context" class="prose prose-lg text-faith-neutral leading-relaxed">
+                    <p
+                        class="first-letter:text-5xl first-letter:font-serif first-letter:text-faith-primary first-letter:float-left first-letter:mr-3">
+                        Trong lịch sử tư tưởng nhân loại, mối quan hệ giữa Đức tin (<em>Fides</em>) và Lý trí
+                        (<em>Ratio</em>) luôn là một chủ đề trọng tâm, thu hút sự quan tâm của các thần học gia, triết
+                        gia
+                        và các nhà khoa học qua nhiều thế kỷ. Đặc biệt trong bối cảnh thế giới hiện đại, khi khoa học kỹ
+                        thuật phát triển với tốc độ vũ bão và chủ nghĩa thế tục ngày càng lan rộng, câu hỏi về vị thế
+                        của
+                        đức tin tôn giáo trong môi trường học thuật càng trở nên cấp thiết hơn bao giờ hết (Gioan Phaolô
+                        II,
+                        1998).
+                    </p>
+
+                    <!-- Statistics Box -->
+                    <div class="grid md:grid-cols-2 gap-4 my-8">
+                        <div class="stat-box">
+                            <div class="stat-number">7,2</div>
+                            <div class="stat-label">Triệu người Công giáo tại Việt Nam</div>
+                            <p class="text-xs text-gray-500 mt-2">Chiếm 7,21% dân số, đứng thứ 5 châu Á (Wikipedia,
+                                2022)
+                            </p>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">2,3</div>
+                            <div class="stat-label">Triệu sinh viên đại học (2024)</div>
+                            <p class="text-xs text-gray-500 mt-2">Tăng 37% so với năm 2019 (Bộ GD&ĐT, 2024)</p>
+                        </div>
+                    </div>
+
+                    <p>
+                        Báo cáo này không chỉ dừng lại ở việc phân tích lý thuyết mà còn đi sâu vào thực tiễn sống động
+                        của
+                        cộng đồng tri thức Công giáo tại Việt Nam – một bối cảnh đặc thù nơi sự giao thoa giữa các giá
+                        trị
+                        truyền thống, đức tin Kitô giáo và các hệ tư tưởng xã hội hiện đại tạo nên những thách đố và cơ
+                        hội
+                        riêng biệt.
+                    </p>
+
+                    <blockquote>
+                        "Đức tin và lý trí được ví như đôi cánh giúp tâm trí con người vươn cao lên trong sự chiêm
+                        nghiệm
+                        chân lý."
+                        <footer class="text-sm mt-2 not-italic text-faith-primary">— Thánh Giáo hoàng Gioan Phaolô II,
+                            <em>Fides et Ratio</em>, 1998
+                        </footer>
+                    </blockquote>
+
+                    <h3 id="section-objectives" class="text-xl font-serif font-semibold text-faith-accent mt-8 mb-4">Mục
+                        tiêu nghiên cứu</h3>
+                    <p>
+                        Mục tiêu của báo cáo là cung cấp một cái nhìn toàn diện, thấu đáo về cách thức người Công giáo –
+                        từ
+                        sinh viên, giảng viên đến các nhà nghiên cứu – đang hiện thực hóa lời mời gọi "làm chứng cho
+                        Chân
+                        lý" trong môi trường đại học và nghiên cứu. Dựa trên nền tảng các văn kiện Giáo hội như Thông
+                        điệp
+                        <em>Fides et Ratio</em> (Đức tin và Lý trí), <em>Lumen Fidei</em> (Ánh sáng Đức tin), cùng các
+                        dữ
+                        liệu thực tế về hoạt động mục vụ và xã hội tại Việt Nam, báo cáo sẽ minh định rằng đức tin và lý
+                        trí
+                        không những không mâu thuẫn mà còn là "đôi cánh" nâng đỡ nhau để con người vươn tới sự thật toàn
+                        vẹn
+                        (Phanxicô, 2013).
+                    </p>
+
+                    <h3 id="section-methodology" class="text-xl font-serif font-semibold text-faith-accent mt-8 mb-4">
+                        Phương pháp tiếp cận</h3>
+                    <p>
+                        Nghiên cứu sử dụng phương pháp tổng hợp và phân tích tài liệu, kết hợp giữa các nguồn sơ cấp
+                        (văn
+                        kiện Giáo hội, thư mục vụ của HĐGMVN) và nguồn thứ cấp (báo cáo thống kê, nghiên cứu học thuật).
+                        Phạm vi nghiên cứu tập trung vào cộng đồng sinh viên và tri thức Công giáo Việt Nam trong giai
+                        đoạn
+                        2020-2026.
+                    </p>
+                </div>
+
+                <!-- References Section -->
+                <section id="section-references" class="references-section mt-12">
+                    <h3 class="text-xl font-serif font-bold text-faith-primary mb-6">Tài liệu tham khảo</h3>
+                    <div class="space-y-3">
+                        <p class="apa-reference">
+                            Bộ Giáo dục và Đào tạo. (2024). <em>Báo cáo thống kê giáo dục đại học năm học
+                                2023-2024</em>. Hà
+                            Nội: Nhà xuất bản Giáo dục.
+                        </p>
+                        <p class="apa-reference">
+                            Gioan Phaolô II. (1998). <em>Fides et Ratio</em> [Thông điệp về mối quan hệ giữa Đức tin và
+                            Lý
+                            trí]. Vatican: Libreria Editrice Vaticana.
+                        </p>
+                        <p class="apa-reference">
+                            Phanxicô. (2013). <em>Lumen Fidei</em> [Thông điệp về Ánh sáng Đức tin]. Vatican: Libreria
+                            Editrice Vaticana.
+                        </p>
+                        <p class="apa-reference">
+                            Wikipedia. (2022). Giáo hội Công giáo Việt Nam. Truy cập từ
+                            https://vi.wikipedia.org/wiki/Giáo_hội_Công_giáo_tại_Việt_Nam
+                        </p>
+                    </div>
+                </section>
+
+                <div class="mt-12 flex justify-end">
+                    <a href="nen-tang.html"
+                        class="group inline-flex items-center px-6 py-3 border border-faith-primary text-base font-medium rounded-md text-faith-primary bg-white hover:bg-faith-primary hover:text-white transition">
+                        Tiếp theo: Nền Tảng
+                        <svg class="ml-2 w-5 h-5 group-hover:translate-x-1 transition" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-faith-light py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="mb-4">
+                <span class="text-xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+            </div>
+            <p class="text-xs text-gray-400">© 2026 Sống và làm chứng Đức tin trong môi trường học thuật.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

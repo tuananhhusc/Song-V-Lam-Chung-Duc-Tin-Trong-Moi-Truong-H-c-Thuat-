@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nền Tảng Thần Học - Đức Tin & Trí Tuệ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'faith-bg': '#F9F7F2',
+                        'faith-primary': '#8B2635',
+                        'faith-secondary': '#D4AF37',
+                        'faith-neutral': '#4A4A4A',
+                        'faith-accent': '#2C3E50',
+                        'faith-light': '#E8E4D9',
+                    },
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans antialiased text-faith-neutral bg-faith-bg flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-faith-light sticky top-0 z-50 shadow-sm/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center cursor-pointer" onclick="window.location.href='index.html'">
+                    <span class="text-2xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="dan-nhap.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Dẫn nhập</a>
+                    <a href="nen-tang.html" class="text-faith-primary font-bold transition text-sm">Nền Tảng</a>
+                    <a href="khoa-hoc.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Khoa Học</a>
+                    <a href="boi-canh.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Bối Cảnh</a>
+                    <a href="muc-vu.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Mục Vụ</a>
+                    <a href="chung-ta.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Chứng Tá</a>
+                    <a href="tuong-lai.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Tương Lai</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-faith-primary text-xl p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-faith-light">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="dan-nhap.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Dẫn
+                    nhập</a>
+                <a href="nen-tang.html"
+                    class="block px-3 py-2 text-base font-bold text-faith-primary bg-faith-bg rounded-md">Nền Tảng</a>
+                <a href="khoa-hoc.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Khoa
+                    Học</a>
+                <a href="boi-canh.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Bối
+                    Cảnh</a>
+                <a href="muc-vu.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Mục
+                    Vụ</a>
+                <a href="chung-ta.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Chứng
+                    Tá</a>
+                <a href="tuong-lai.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Tương
+                    Lai</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-white border-b border-faith-light py-6 shadow-sm/30">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="text-faith-secondary text-xl font-serif font-bold mb-1">II</div>
+            <h1 class="text-2xl md:text-3xl font-serif font-bold text-faith-primary mb-2">Nền Tảng Thần Học & Triết Học
+            </h1>
+            <p class="text-sm text-faith-neutral/80 max-w-2xl mx-auto">Mối quan hệ biện chứng giữa Đức tin
+                (<em>Fides</em>) và Lý trí (<em>Ratio</em>) trong Truyền thống Tri thức Công giáo</p>
+            <div class="flex items-center justify-center gap-3 mt-3 opacity-40">
+                <span class="h-px w-8 bg-faith-primary"></span>
+                <span class="text-faith-secondary text-xs">✦</span>
+                <span class="h-px w-8 bg-faith-primary"></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12 flex-grow">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Sidebar Table of Contents -->
+            <aside class="lg:w-64 shrink-0">
+                <nav class="lg:sticky lg:top-24 bg-white p-6 rounded-lg border border-faith-light shadow-sm">
+                    <h4 class="text-sm font-bold text-faith-accent uppercase tracking-wider mb-4">Nội Dung</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#section-timeline"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Lịch Sử Đối Thoại
+                            </a></li>
+                        <li><a href="#section-doctors"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Tiến Sĩ Hội Thánh
+                            </a></li>
+                        <li><a href="#section-fides"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Fides et Ratio
+                            </a></li>
+                        <li><a href="#section-lumen"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Lumen Fidei
+                            </a></li>
+                        <li><a href="#section-references"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Tài Liệu Tham Khảo
+                            </a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="flex-1 fade-on-scroll">
+
+                <!-- Opening Quote -->
+                <blockquote class="text-center border-l-0 bg-faith-primary/5 p-8 rounded-lg mb-10">
+                    <p class="text-xl font-serif italic text-faith-accent leading-relaxed">
+                        "Đức tin và lý trí được ví như đôi cánh giúp tâm trí con người vươn cao lên trong sự chiêm
+                        nghiệm
+                        chân lý."
+                    </p>
+                    <footer class="text-sm mt-4 not-italic text-faith-primary font-medium">
+                        — Thánh Giáo hoàng Gioan Phaolô II, <em>Fides et Ratio</em>, số 1
+                    </footer>
+                </blockquote>
+
+                <!-- Introduction -->
+                <div class="prose prose-lg text-faith-neutral leading-relaxed mb-10">
+                    <p
+                        class="first-letter:text-5xl first-letter:font-serif first-letter:text-faith-primary first-letter:float-left first-letter:mr-3">
+                        Truyền thống Tri thức Công giáo (<em>Catholic Intellectual Tradition</em>) khẳng định rằng đức
+                        tin
+                        và lý trí không phải là hai thế lực đối kháng, mà là hai con đường bổ túc dẫn đến cùng một Chân
+                        lý.
+                        Từ thời các Giáo phụ đến các Tiến sĩ Hội Thánh, từ thời Trung cổ đến hiện đại, Giáo hội luôn
+                        nuôi
+                        dưỡng sự hài hòa giữa niềm tin tôn giáo và khám phá tri thức.
+                    </p>
+                </div>
+
+                <!-- Timeline: Faith-Reason Dialogue -->
+                <div id="section-timeline" class="bg-white p-6 rounded-lg border border-faith-light mb-10">
+                    <h3 class="text-xl font-serif font-bold text-faith-accent mb-6 text-center">Lịch Sử Đối Thoại Đức
+                        Tin &
+                        Lý Trí</h3>
+                    <div class="relative">
+                        <!-- Timeline Line -->
+                        <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-faith-secondary/30 hidden md:block"></div>
+
+                        <div class="space-y-6">
+                            <!-- Era 1 -->
+                            <div class="flex gap-6">
+                                <div
+                                    class="hidden md:flex w-8 h-8 bg-faith-secondary text-white rounded-full items-center justify-center text-xs font-bold shrink-0">
+                                    I</div>
+                                <div class="flex-1 bg-faith-bg/50 p-4 rounded-lg">
+                                    <div class="text-sm font-bold text-faith-primary">Thế kỷ II-V: Thời Giáo Phụ</div>
+                                    <p class="text-sm mt-1">Các Giáo phụ như Justin Tử đạo, Clement Alexandria đã đối
+                                        thoại
+                                        với triết học Hy Lạp, khẳng định Logos (Lý trí) đã hiện hữu trước khi Đức Kitô
+                                        nhập
+                                        thể.</p>
+                                </div>
+                            </div>
+
+                            <!-- Era 2 -->
+                            <div class="flex gap-6">
+                                <div
+                                    class="hidden md:flex w-8 h-8 bg-faith-secondary text-white rounded-full items-center justify-center text-xs font-bold shrink-0">
+                                    II</div>
+                                <div class="flex-1 bg-faith-bg/50 p-4 rounded-lg">
+                                    <div class="text-sm font-bold text-faith-primary">Thế kỷ V: Thánh Augustinô
+                                        (354-430)
+                                    </div>
+                                    <p class="text-sm mt-1 italic">"Credo ut intelligam" – Tôi tin để tôi hiểu. Đức tin
+                                        soi
+                                        sáng lý trí, và lý trí củng cố đức tin trong hành trình tìm Chân lý.</p>
+                                </div>
+                            </div>
+
+                            <!-- Era 3 -->
+                            <div class="flex gap-6">
+                                <div
+                                    class="hidden md:flex w-8 h-8 bg-faith-secondary text-white rounded-full items-center justify-center text-xs font-bold shrink-0">
+                                    III</div>
+                                <div class="flex-1 bg-faith-bg/50 p-4 rounded-lg">
+                                    <div class="text-sm font-bold text-faith-primary">Thế kỷ XIII: Thánh Tôma Aquinô
+                                        (1225-1274)</div>
+                                    <p class="text-sm mt-1">Tổng hợp triết học Aristotle với thần học Kitô giáo trong
+                                        <em>Summa Theologiae</em>. Phân biệt nhưng không tách rời đức tin và lý trí – cả
+                                        hai
+                                        đều dẫn đến Thiên Chúa.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Era 4 -->
+                            <div class="flex gap-6">
+                                <div
+                                    class="hidden md:flex w-8 h-8 bg-faith-secondary text-white rounded-full items-center justify-center text-xs font-bold shrink-0">
+                                    IV</div>
+                                <div class="flex-1 bg-faith-bg/50 p-4 rounded-lg">
+                                    <div class="text-sm font-bold text-faith-primary">1998: Thông điệp Fides et Ratio
+                                    </div>
+                                    <p class="text-sm mt-1">Thánh Giáo hoàng Gioan Phaolô II khẳng định lại mối quan hệ
+                                        hài
+                                        hòa giữa đức tin và lý trí, phản bác chủ nghĩa duy lý cực đoan và chủ nghĩa
+                                        phi-lý-tính.</p>
+                                </div>
+                            </div>
+
+                            <!-- Era 5 -->
+                            <div class="flex gap-6">
+                                <div
+                                    class="hidden md:flex w-8 h-8 bg-faith-secondary text-white rounded-full items-center justify-center text-xs font-bold shrink-0">
+                                    V</div>
+                                <div class="flex-1 bg-faith-bg/50 p-4 rounded-lg">
+                                    <div class="text-sm font-bold text-faith-primary">2013: Thông điệp Lumen Fidei</div>
+                                    <p class="text-sm mt-1">Đức Phanxicô mô tả đức tin như "ánh sáng" soi chiếu toàn bộ
+                                        đời
+                                        sống con người, bao gồm cả hoạt động tri thức và khoa học.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Two Doctors of the Church -->
+                <h3 id="section-doctors" class="text-2xl font-serif font-bold text-faith-accent mb-6">Hai Tiến Sĩ Hội
+                    Thánh Tiêu Biểu</h3>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-10">
+                    <!-- Augustine -->
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-faith-primary">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div
+                                class="w-16 h-16 bg-faith-primary/10 rounded-full flex items-center justify-center text-3xl">
+                                📖</div>
+                            <div>
+                                <h4 class="font-bold text-faith-primary text-lg">Thánh Augustinô</h4>
+                                <p class="text-sm text-gray-500">354-430 | Hippo, Bắc Phi</p>
+                            </div>
+                        </div>
+                        <blockquote class="border-l-2 border-faith-secondary pl-4 italic text-sm mb-4">
+                            "Credo ut intelligam" – Tôi tin để tôi hiểu
+                        </blockquote>
+                        <p class="text-sm leading-relaxed">
+                            Augustinô nhấn mạnh đức tin là điểm khởi đầu để lý trí có thể hiểu sâu hơn về Thiên Chúa và
+                            thế
+                            giới. Tác phẩm <em>Tự Thuật</em> (Confessions) và <em>Thành Đô Thiên Chúa</em> thể hiện hành
+                            trình từ hoài nghi đến xác tín, từ triết học Tân-Plato đến đức tin Kitô giáo.
+                        </p>
+                    </div>
+
+                    <!-- Aquinas -->
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-faith-secondary">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div
+                                class="w-16 h-16 bg-faith-secondary/10 rounded-full flex items-center justify-center text-3xl">
+                                ⚖️</div>
+                            <div>
+                                <h4 class="font-bold text-faith-accent text-lg">Thánh Tôma Aquinô</h4>
+                                <p class="text-sm text-gray-500">1225-1274 | Naples, Ý</p>
+                            </div>
+                        </div>
+                        <blockquote class="border-l-2 border-faith-primary pl-4 italic text-sm mb-4">
+                            "Fides quaerens intellectum" – Đức tin tìm kiếm sự hiểu biết
+                        </blockquote>
+                        <p class="text-sm leading-relaxed">
+                            Được mệnh danh "Thiên thần Tiến sĩ" (Doctor Angelicus), Tôma Aquinô đã tổng hợp triết học
+                            Aristotle với mạc khải Kitô giáo. <em>Summa Theologiae</em> là công trình bách khoa thần
+                            học,
+                            chứng minh đức tin và lý trí bổ túc lẫn nhau trong hành trình tìm Chân lý.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Fides et Ratio Key Points -->
+                <div class="bg-faith-primary text-white p-8 rounded-lg mb-10">
+                    <h3 id="section-fides" class="text-xl font-bold mb-6 text-center">Những Điểm Then Chốt Từ <em>Fides
+                            et Ratio</em>
+                        (1998)
+                    </h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-white/10 p-4 rounded">
+                            <div class="text-faith-secondary font-bold mb-2">§ 1 - Đôi Cánh</div>
+                            <p class="text-sm text-white/90">"Đức tin và lý trí là đôi cánh giúp tâm trí con người vươn
+                                cao
+                                trong sự chiêm nghiệm chân lý."</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded">
+                            <div class="text-faith-secondary font-bold mb-2">§ 43 - Không Mâu Thuẫn</div>
+                            <p class="text-sm text-white/90">"Không thể có mâu thuẫn thực sự giữa đức tin và lý trí vì
+                                cả
+                                hai đều bắt nguồn từ Thiên Chúa, nguồn mạch của mọi chân lý."</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded">
+                            <div class="text-faith-secondary font-bold mb-2">§ 88 - Triết Học Kitô Giáo</div>
+                            <p class="text-sm text-white/90">"Triết học cần phải mở ra cho chiều kích siêu việt, và đức
+                                tin
+                                cần triết học để diễn tả và bảo vệ các chân lý mạc khải."</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded">
+                            <div class="text-faith-secondary font-bold mb-2">§ 106 - Lời Khẩn Cầu</div>
+                            <p class="text-sm text-white/90">"Tôi khẩn thiết kêu gọi các triết gia Kitô giáo hãy dũng
+                                cảm
+                                lấy lại truyền thống tri thức phong phú của Giáo hội."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lumen Fidei -->
+                <div class="bg-white p-6 rounded-lg border border-faith-light mb-10">
+                    <h3 id="section-lumen" class="text-xl font-serif font-bold text-faith-accent mb-4">Thông Điệp
+                        <em>Lumen Fidei</em>
+                        (2013)
+                    </h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="text-center p-4 bg-faith-bg/50 rounded">
+                            <div class="text-3xl mb-2">💡</div>
+                            <div class="font-bold text-faith-primary text-sm">Ánh Sáng Đức Tin</div>
+                            <p class="text-xs mt-1">Đức tin soi chiếu toàn bộ đời sống, không chỉ đời sống thiêng liêng
+                            </p>
+                        </div>
+                        <div class="text-center p-4 bg-faith-bg/50 rounded">
+                            <div class="text-3xl mb-2">🔗</div>
+                            <div class="font-bold text-faith-primary text-sm">Đức Tin & Chân Lý</div>
+                            <p class="text-xs mt-1">Đức tin mở ra cho sự thật khách quan, không phải chủ quan cá nhân
+                            </p>
+                        </div>
+                        <div class="text-center p-4 bg-faith-bg/50 rounded">
+                            <div class="text-3xl mb-2">🌍</div>
+                            <div class="font-bold text-faith-primary text-sm">Đức Tin & Công Ích</div>
+                            <p class="text-xs mt-1">Đức tin thúc đẩy xây dựng xã hội công bằng và nhân ái</p>
+                        </div>
+                    </div>
+                    <blockquote class="mt-6 text-center italic text-sm">
+                        "Ai tin thì thấy; họ thấy bằng một ánh sáng soi chiếu toàn bộ hành trình cuộc đời."
+                        <footer class="not-italic text-faith-primary mt-1">— Đức Phanxicô, <em>Lumen Fidei</em>, số 1
+                        </footer>
+                    </blockquote>
+                </div>
+
+                <!-- Catholic Intellectual Tradition -->
+                <div class="bg-faith-accent text-white p-8 rounded-lg mb-10">
+                    <h3 class="text-xl font-bold mb-4 text-center">Truyền Thống Tri Thức Công Giáo</h3>
+                    <p class="text-white/90 text-center mb-6 max-w-2xl mx-auto">
+                        Trên thế giới, hàng trăm đại học Công giáo như Notre Dame, Georgetown, Gregoriana tiếp tục
+                        truyền
+                        thống tri thức này, đào tạo sinh viên trong sự hài hòa giữa đức tin và lý trí.
+                    </p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                        <div>
+                            <div class="text-3xl font-bold text-faith-secondary">1.800+</div>
+                            <div class="text-xs text-white/70">Đại học Công giáo toàn cầu</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-faith-secondary">300.000</div>
+                            <div class="text-xs text-white/70">Trường học các cấp</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-faith-secondary">70+</div>
+                            <div class="text-xs text-white/70">Triệu học sinh & sinh viên</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-faith-secondary">800+</div>
+                            <div class="text-xs text-white/70">Năm truyền thống đại học</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- References Section -->
+                <section id="section-references" class="references-section mt-12">
+                    <h3 class="text-xl font-serif font-bold text-faith-primary mb-6">Tài liệu tham khảo</h3>
+                    <div class="space-y-3">
+                        <p class="apa-reference">
+                            Augustinô. (397-400). <em>Confessiones</em> [Tự Thuật]. Hippo.
+                        </p>
+                        <p class="apa-reference">
+                            Gioan Phaolô II. (1998). <em>Fides et Ratio</em> [Đức tin và Lý trí]. Vatican: Libreria
+                            Editrice
+                            Vaticana.
+                        </p>
+                        <p class="apa-reference">
+                            Phanxicô. (2013). <em>Lumen Fidei</em> [Ánh sáng Đức tin]. Vatican: Libreria Editrice
+                            Vaticana.
+                        </p>
+                        <p class="apa-reference">
+                            Ratzinger, J. (2004). <em>Introduction to Christianity</em>. San Francisco: Ignatius Press.
+                        </p>
+                        <p class="apa-reference">
+                            Tôma Aquinô. (1265-1274). <em>Summa Theologiae</em>. Paris.
+                        </p>
+                    </div>
+                </section>
+
+                <div class="mt-12 flex justify-between">
+                    <a href="dan-nhap.html"
+                        class="inline-flex items-center px-6 py-3 border border-gray-300 shadow-sm text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 transition">
+                        ← Quay lại
+                    </a>
+                    <a href="khoa-hoc.html"
+                        class="group inline-flex items-center px-6 py-3 border border-faith-primary text-base font-medium rounded-md text-faith-primary bg-white hover:bg-faith-primary hover:text-white transition">
+                        Tiếp theo: Khoa Học & Đức Tin
+                        <svg class="ml-2 w-5 h-5 group-hover:translate-x-1 transition" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-faith-light py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="mb-4">
+                <span class="text-xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+            </div>
+            <p class="text-xs text-gray-400">© 2026 Sống và làm chứng Đức tin trong môi trường học thuật.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

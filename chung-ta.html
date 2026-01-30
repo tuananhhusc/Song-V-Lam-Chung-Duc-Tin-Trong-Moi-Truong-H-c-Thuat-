@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sống & Làm Chứng - Đức Tin & Trí Tuệ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'faith-bg': '#F9F7F2',
+                        'faith-primary': '#8B2635',
+                        'faith-secondary': '#D4AF37',
+                        'faith-neutral': '#4A4A4A',
+                        'faith-accent': '#2C3E50',
+                        'faith-light': '#E8E4D9',
+                    },
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans antialiased text-faith-neutral bg-faith-bg flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-faith-light sticky top-0 z-50 shadow-sm/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center cursor-pointer" onclick="window.location.href='index.html'">
+                    <span class="text-2xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="dan-nhap.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Dẫn nhập</a>
+                    <a href="nen-tang.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Nền Tảng</a>
+                    <a href="khoa-hoc.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Khoa Học</a>
+                    <a href="boi-canh.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Bối Cảnh</a>
+                    <a href="muc-vu.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Mục Vụ</a>
+                    <a href="chung-ta.html" class="text-faith-primary font-bold transition text-sm">Chứng Tá</a>
+                    <a href="tuong-lai.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Tương Lai</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-faith-primary text-xl p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-faith-light">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="dan-nhap.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Dẫn
+                    nhập</a>
+                <a href="nen-tang.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Nền
+                    Tảng</a>
+                <a href="khoa-hoc.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Khoa
+                    Học</a>
+                <a href="boi-canh.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Bối
+                    Cảnh</a>
+                <a href="muc-vu.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Mục
+                    Vụ</a>
+                <a href="chung-ta.html"
+                    class="block px-3 py-2 text-base font-bold text-faith-primary bg-faith-bg rounded-md">Chứng Tá</a>
+                <a href="tuong-lai.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Tương
+                    Lai</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-white border-b border-faith-light py-6 shadow-sm/30">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="text-faith-secondary text-xl font-serif font-bold mb-1">VI</div>
+            <h1 class="text-2xl md:text-3xl font-serif font-bold text-faith-primary mb-2">Sống & Làm Chứng
+                (<em>Orthopraxis</em>)</h1>
+            <p class="text-sm text-faith-neutral/80 max-w-2xl mx-auto">Từ Orthodoxy (niềm tin đúng) đến Orthopraxis
+                (thực hành đúng) – Chứng tá bằng đời sống cụ thể</p>
+            <div class="flex items-center justify-center gap-3 mt-3 opacity-40">
+                <span class="h-px w-8 bg-faith-primary"></span>
+                <span class="text-faith-secondary text-xs">✦</span>
+                <span class="h-px w-8 bg-faith-primary"></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12 flex-grow">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Sidebar Table of Contents -->
+            <aside class="lg:w-64 shrink-0">
+                <nav class="lg:sticky lg:top-24 bg-white p-6 rounded-lg border border-faith-light shadow-sm">
+                    <h4 class="text-sm font-bold text-faith-accent uppercase tracking-wider mb-4">Nội Dung</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#section-areas"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Ba Lĩnh Vực Chứng Tá
+                            </a></li>
+                        <li><a href="#section-other"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Những Hình Thức Khác
+                            </a></li>
+                        <li><a href="#section-references"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Tài Liệu Tham Khảo
+                            </a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="flex-1 fade-on-scroll">
+
+                <!-- Opening Quote -->
+                <blockquote class="text-center border-l-0 bg-faith-primary/5 p-8 rounded-lg mb-10">
+                    <p class="text-xl font-serif italic text-faith-accent leading-relaxed">
+                        "Đức tin không có việc làm là đức tin chết."
+                    </p>
+                    <footer class="text-sm mt-4 not-italic text-faith-primary font-medium">
+                        — Gc 2:26
+                    </footer>
+                </blockquote>
+
+                <!-- Introduction -->
+                <div class="prose prose-lg text-faith-neutral leading-relaxed mb-10">
+                    <p
+                        class="first-letter:text-5xl first-letter:font-serif first-letter:text-faith-primary first-letter:float-left first-letter:mr-3">
+                        Orthodoxy (niềm tin đúng đắn) phải đi đôi với Orthopraxis (thực hành đúng đắn). Sinh viên Công
+                        giáo
+                        không chỉ tin mà còn sống và làm chứng bằng hành động cụ thể trong xã hội. Đây là những "chứng
+                        từ
+                        sống động" đánh đổ mọi định kiến về tôn giáo và minh chứng rằng đức tin Kitô giáo là nguồn sức
+                        sống
+                        biến đổi xã hội.
+                    </p>
+                </div>
+
+                <!-- Three Main Witness Areas -->
+                <h3 id="section-areas" class="text-2xl font-serif font-bold text-faith-accent mb-6">Ba Lĩnh Vực Chứng Tá
+                </h3>
+
+                <div class="space-y-6 mb-10">
+                    <!-- Witness 1: Pro-life -->
+                    <div class="bg-white rounded-lg border border-faith-light overflow-hidden">
+                        <div class="bg-faith-primary text-white px-6 py-4 flex items-center gap-4">
+                            <div
+                                class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center text-2xl font-bold">
+                                1</div>
+                            <div>
+                                <h4 class="text-lg font-bold">Bảo Vệ Sự Sống (<em>Pro Vita</em>)</h4>
+                                <p class="text-sm text-white/80">Hoạt động dấn thân mạnh mẽ nhất của sinh viên Công giáo
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-sm leading-relaxed mb-4">
+                                Trong bối cảnh Việt Nam đứng thứ 2 thế giới về tỷ lệ phá thai, các nhóm sinh viên Công
+                                giáo
+                                đã âm thầm hành động để bảo vệ sự sống:
+                            </p>
+                            <div class="grid md:grid-cols-2 gap-4 mb-4">
+                                <div class="bg-faith-bg/50 p-4 rounded">
+                                    <h5 class="font-bold text-faith-primary text-sm mb-2">Thu Nhận & Chôn Cất Thai Nhi
+                                    </h5>
+                                    <p class="text-xs">Nghĩa trang Bắc Ninh và các địa điểm khác đã an táng 6.000-8.000
+                                        thai
+                                        nhi, một chứng tá về phẩm giá con người từ lúc thụ thai.</p>
+                                </div>
+                                <div class="bg-faith-bg/50 p-4 rounded">
+                                    <h5 class="font-bold text-faith-primary text-sm mb-2">Hỗ Trợ Bà Mẹ Đơn Thân</h5>
+                                    <p class="text-xs">Các nhóm như Mái Ấm Tình Mẹ cung cấp nơi ở, hỗ trợ tâm lý và việc
+                                        làm
+                                        cho các bà mẹ chọn giữ con.</p>
+                                </div>
+                            </div>
+                            <div class="bg-faith-primary/5 p-4 rounded flex items-center gap-4">
+                                <div class="text-3xl">📚</div>
+                                <div>
+                                    <div class="font-bold text-faith-primary text-sm">Giáo Dục & Tọa Đàm</div>
+                                    <p class="text-xs">Tổ chức các buổi chia sẻ khoa học về sự phát triển thai nhi, đạo
+                                        đức
+                                        sinh học, và giáo dục giới tính lành mạnh.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Witness 2: Tiep Suc Mua Thi -->
+                    <div class="bg-white rounded-lg border border-faith-light overflow-hidden">
+                        <div class="bg-faith-secondary text-white px-6 py-4 flex items-center gap-4">
+                            <div
+                                class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center text-2xl font-bold">
+                                2</div>
+                            <div>
+                                <h4 class="text-lg font-bold">Tiếp Sức Mùa Thi</h4>
+                                <p class="text-sm text-white/80">Chương trình thiện nguyện lớn nhất cả nước mỗi kỳ thi
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-sm leading-relaxed mb-4">
+                                Khởi nguồn từ sinh viên Công giáo, chương trình đã lan tỏa thành phong trào toàn quốc,
+                                hỗ
+                                trợ hàng trăm ngàn thí sinh mỗi năm:
+                            </p>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4 text-center">
+                                <div class="bg-faith-bg/50 p-3 rounded">
+                                    <div class="text-2xl font-bold text-faith-primary">23.000+</div>
+                                    <div class="text-xs">Tình nguyện viên</div>
+                                </div>
+                                <div class="bg-faith-bg/50 p-3 rounded">
+                                    <div class="text-2xl font-bold text-faith-primary">171</div>
+                                    <div class="text-xs">Điểm thi hỗ trợ</div>
+                                </div>
+                                <div class="bg-faith-bg/50 p-3 rounded">
+                                    <div class="text-2xl font-bold text-faith-primary">2001</div>
+                                    <div class="text-xs">Năm khởi đầu</div>
+                                </div>
+                                <div class="bg-faith-bg/50 p-3 rounded">
+                                    <div class="text-2xl font-bold text-faith-primary">AI</div>
+                                    <div class="text-xs">Chatbot 2025</div>
+                                </div>
+                            </div>
+                            <div class="text-sm">
+                                <strong>Hoạt động:</strong> Cung cấp chỗ trọ miễn phí, xe ôm đưa đón, nước uống, tư vấn
+                                tâm
+                                lý, và thông tin tuyển sinh cho thí sinh và phụ huynh.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Witness 3: Professional -->
+                    <div class="bg-white rounded-lg border border-faith-light overflow-hidden">
+                        <div class="bg-faith-accent text-white px-6 py-4 flex items-center gap-4">
+                            <div
+                                class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center text-2xl font-bold">
+                                3</div>
+                            <div>
+                                <h4 class="text-lg font-bold">Tri Thức Dấn Thân</h4>
+                                <p class="text-sm text-white/80">Mang đạo vào đời qua chuyên môn nghề nghiệp</p>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="border border-faith-light rounded p-4">
+                                    <h5 class="font-bold text-faith-primary mb-2">Gia Đình Luca</h5>
+                                    <p class="text-xs text-gray-500 mb-2">Nhóm Y Bác sĩ Công giáo</p>
+                                    <p class="text-sm mb-3">Khám chữa bệnh miễn phí cho người nghèo và vùng sâu vùng xa.
+                                    </p>
+                                    <div class="grid grid-cols-2 gap-2 text-center text-xs">
+                                        <div class="bg-faith-bg/50 p-2 rounded">
+                                            <div class="font-bold text-faith-primary">16.820</div>
+                                            <div>Bệnh nhân (10 năm)</div>
+                                        </div>
+                                        <div class="bg-faith-bg/50 p-2 rounded">
+                                            <div class="font-bold text-faith-primary">98</div>
+                                            <div>Đợt khám</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="border border-faith-light rounded p-4">
+                                    <h5 class="font-bold text-faith-primary mb-2">Doanh Nhân Công Giáo</h5>
+                                    <p class="text-xs text-gray-500 mb-2">Kinh doanh theo Học thuyết Xã hội</p>
+                                    <p class="text-sm mb-3">Áp dụng nguyên tắc công bằng, liên đới và bổ trợ trong kinh
+                                        doanh.</p>
+                                    <ul class="text-xs space-y-1 list-disc ml-4">
+                                        <li>Trả lương công bằng</li>
+                                        <li>Bảo vệ môi trường</li>
+                                        <li>Đầu tư cho cộng đồng</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other Forms of Witness -->
+                <div class="bg-faith-primary text-white p-8 rounded-lg mb-10">
+                    <h3 id="section-other" class="text-xl font-bold mb-6 text-center">Những Hình Thức Chứng Tá Khác</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-bold text-faith-secondary mb-3">📚 Trong Học Thuật</h4>
+                            <ul class="text-sm space-y-2 text-white/90">
+                                <li>• Trung thực trong thi cử và nghiên cứu</li>
+                                <li>• Phản biện khoa học có trách nhiệm</li>
+                                <li>• Đóng góp kiến thức phục vụ xã hội</li>
+                                <li>• Nghiên cứu ứng dụng vì ích chung</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-faith-secondary mb-3">🌍 Trong Xã Hội</h4>
+                            <ul class="text-sm space-y-2 text-white/90">
+                                <li>• Bác ái và phục vụ người nghèo</li>
+                                <li>• Bảo vệ môi trường (<em>Laudato Si'</em>)</li>
+                                <li>• Thăng tiến công lý xã hội</li>
+                                <li>• Xây dựng hòa bình và đối thoại</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Key Insight -->
+                <blockquote class="mb-10">
+                    "Chứng tá của đời sống có sức thuyết phục hơn mọi lời nói. Người ta sẽ tin vì họ thấy, không chỉ vì
+                    họ nghe."
+                    <footer class="text-sm mt-2 not-italic text-faith-primary">— Đức Phaolô VI, <em>Evangelii
+                            Nuntiandi</em>, số 41</footer>
+                </blockquote>
+
+                <!-- References Section -->
+                <section id="section-references" class="references-section mt-12">
+                    <h3 class="text-xl font-serif font-bold text-faith-primary mb-6">Tài liệu tham khảo</h3>
+                    <div class="space-y-3">
+                        <p class="apa-reference">
+                            Gia đình Luca Việt Nam. (2024). <em>Báo cáo hoạt động 10 năm (2014-2024)</em>. TP. Hồ Chí
+                            Minh.
+                        </p>
+                        <p class="apa-reference">
+                            Phaolô VI. (1975). <em>Evangelii Nuntiandi</em> [Tông huấn về Loan báo Tin Mừng]. Vatican:
+                            Libreria Editrice Vaticana.
+                        </p>
+                        <p class="apa-reference">
+                            Phanxicô. (2015). <em>Laudato Si': Thông điệp về việc chăm sóc ngôi nhà chung</em>. Vatican:
+                            Libreria Editrice Vaticana.
+                        </p>
+                        <p class="apa-reference">
+                            Tiếp Sức Mùa Thi. (2024). <em>Thống kê hoạt động 2001-2024</em>. Truy cập từ
+                            https://tiepsucmuathi.vn/
+                        </p>
+                    </div>
+                </section>
+
+                <div class="mt-12 flex justify-between">
+                    <a href="muc-vu.html"
+                        class="inline-flex items-center px-6 py-3 border border-gray-300 shadow-sm text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 transition">
+                        ← Quay lại
+                    </a>
+                    <a href="tuong-lai.html"
+                        class="group inline-flex items-center px-6 py-3 border border-faith-primary text-base font-medium rounded-md text-faith-primary bg-white hover:bg-faith-primary hover:text-white transition">
+                        Tiếp theo: Hướng Tới Tương Lai
+                        <svg class="ml-2 w-5 h-5 group-hover:translate-x-1 transition" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-faith-light py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="mb-4">
+                <span class="text-xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+            </div>
+            <p class="text-xs text-gray-400">© 2026 Sống và làm chứng Đức tin trong môi trường học thuật.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

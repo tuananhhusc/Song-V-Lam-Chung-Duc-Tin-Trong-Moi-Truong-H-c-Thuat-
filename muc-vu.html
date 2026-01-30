@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mục Vụ & Hỗ Trợ - Đức Tin & Trí Tuệ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'faith-bg': '#F9F7F2',
+                        'faith-primary': '#8B2635',
+                        'faith-secondary': '#D4AF37',
+                        'faith-neutral': '#4A4A4A',
+                        'faith-accent': '#2C3E50',
+                        'faith-light': '#E8E4D9',
+                    },
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans antialiased text-faith-neutral bg-faith-bg flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-faith-light sticky top-0 z-50 shadow-sm/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center cursor-pointer" onclick="window.location.href='index.html'">
+                    <span class="text-2xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="dan-nhap.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Dẫn nhập</a>
+                    <a href="nen-tang.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Nền Tảng</a>
+                    <a href="khoa-hoc.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Khoa Học</a>
+                    <a href="boi-canh.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Bối Cảnh</a>
+                    <a href="muc-vu.html" class="text-faith-primary font-bold transition text-sm">Mục Vụ</a>
+                    <a href="chung-ta.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Chứng Tá</a>
+                    <a href="tuong-lai.html"
+                        class="text-faith-neutral hover:text-faith-primary font-medium transition text-sm">Tương Lai</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-faith-primary text-xl p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-faith-light">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="dan-nhap.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Dẫn
+                    nhập</a>
+                <a href="nen-tang.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Nền
+                    Tảng</a>
+                <a href="khoa-hoc.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Khoa
+                    Học</a>
+                <a href="boi-canh.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Bối
+                    Cảnh</a>
+                <a href="muc-vu.html"
+                    class="block px-3 py-2 text-base font-bold text-faith-primary bg-faith-bg rounded-md">Mục Vụ</a>
+                <a href="chung-ta.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Chứng
+                    Tá</a>
+                <a href="tuong-lai.html"
+                    class="block px-3 py-2 text-base font-medium text-faith-neutral hover:text-faith-primary hover:bg-faith-bg rounded-md">Tương
+                    Lai</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-white border-b border-faith-light py-6 shadow-sm/30">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="text-faith-secondary text-xl font-serif font-bold mb-1">V</div>
+            <h1 class="text-2xl md:text-3xl font-serif font-bold text-faith-primary mb-2">Cấu Trúc Mục Vụ & Hỗ Trợ</h1>
+            <p class="text-sm text-faith-neutral/80 max-w-2xl mx-auto">Lưu xá sinh viên, Phong trào SVCG, và các chương
+                trình đào tạo đồng hành với người trẻ Công giáo</p>
+            <div class="flex items-center justify-center gap-3 mt-3 opacity-40">
+                <span class="h-px w-8 bg-faith-primary"></span>
+                <span class="text-faith-secondary text-xs">✦</span>
+                <span class="h-px w-8 bg-faith-primary"></span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12 flex-grow">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Sidebar Table of Contents -->
+            <aside class="lg:w-64 shrink-0">
+                <nav class="lg:sticky lg:top-24 bg-white p-6 rounded-lg border border-faith-light shadow-sm">
+                    <h4 class="text-sm font-bold text-faith-accent uppercase tracking-wider mb-4">Nội Dung</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#section-pillars"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Lưu Xá & SVCG
+                            </a></li>
+                        <li><a href="#section-activities"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Hoạt Động Mục Vụ
+                            </a></li>
+                        <li><a href="#section-ignatian"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Linh Đạo I-nhã
+                            </a></li>
+                        <li><a href="#section-regional"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>SVCG Các Vùng
+                            </a></li>
+                        <li><a href="#section-references"
+                                class="flex items-start text-faith-neutral hover:text-faith-primary transition">
+                                <span class="text-faith-secondary mr-2">•</span>Tài Liệu Tham Khảo
+                            </a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Main Content -->
+            <article class="flex-1 fade-on-scroll">
+
+                <!-- Opening Quote -->
+                <blockquote class="text-center border-l-0 bg-faith-primary/5 p-8 rounded-lg mb-10">
+                    <p class="text-xl font-serif italic text-faith-accent leading-relaxed">
+                        "Thầy là cây nho, anh em là cành. Ai ở lại trong Thầy và Thầy ở lại trong người ấy, thì người ấy
+                        sinh nhiều hoa trái."
+                    </p>
+                    <footer class="text-sm mt-4 not-italic text-faith-primary font-medium">
+                        — Ga 15:5
+                    </footer>
+                </blockquote>
+
+                <!-- Introduction -->
+                <div class="prose prose-lg text-faith-neutral leading-relaxed mb-10">
+                    <p
+                        class="first-letter:text-5xl first-letter:font-serif first-letter:text-faith-primary first-letter:float-left first-letter:mr-3">
+                        Để đáp ứng nhu cầu đồng hành thiêng liêng và học thuật cho sinh viên Công giáo, Giáo hội tại
+                        Việt
+                        Nam đã xây dựng một hệ thống mục vụ toàn diện. Hệ thống này bao gồm các lưu xá sinh viên do các
+                        dòng
+                        tu điều hành, phong trào Sinh viên Công giáo (SVCG), và các chương trình đào tạo chuyên biệt.
+                    </p>
+                </div>
+
+                <!-- Two Main Pillars -->
+                <div id="section-pillars" class="grid md:grid-cols-2 gap-6 mb-10">
+                    <!-- Dormitories -->
+                    <div class="bg-white p-6 rounded-lg border border-faith-light">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div
+                                class="w-14 h-14 bg-faith-primary/10 rounded-full flex items-center justify-center text-3xl">
+                                🏠</div>
+                            <div>
+                                <h3 class="font-bold text-faith-primary text-lg">Lưu Xá Sinh Viên</h3>
+                                <p class="text-xs text-gray-500 italic">"Tiểu chủng viện cho giáo dân"</p>
+                            </div>
+                        </div>
+                        <p class="text-sm leading-relaxed mb-4">
+                            Tại các đô thị lớn như TP.HCM, Hà Nội, Đà Nẵng, hàng trăm lưu xá của các dòng tu cung cấp
+                            môi
+                            trường sống an toàn với nội quy chặt chẽ và chương trình huấn luyện toàn diện.
+                        </p>
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2 text-sm">
+                                <span class="text-faith-secondary">✓</span>
+                                <span>Thánh lễ và giờ kinh nguyện hàng ngày</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-sm">
+                                <span class="text-faith-secondary">✓</span>
+                                <span>Đào tạo kỹ năng sống & nhân bản</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-sm">
+                                <span class="text-faith-secondary">✓</span>
+                                <span>Giáo lý hôn nhân gia đình</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-sm">
+                                <span class="text-faith-secondary">✓</span>
+                                <span>Linh hướng cá nhân định kỳ</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SVCG -->
+                    <div class="bg-white p-6 rounded-lg border border-faith-light">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div
+                                class="w-14 h-14 bg-faith-secondary/10 rounded-full flex items-center justify-center text-3xl">
+                                🌿</div>
+                            <div>
+                                <h3 class="font-bold text-faith-accent text-lg">Phong Trào SVCG</h3>
+                                <p class="text-xs text-gray-500 italic">Sinh Viên Công Giáo</p>
+                            </div>
+                        </div>
+                        <p class="text-sm leading-relaxed mb-4">
+                            Mạng lưới kết nối sinh viên Công giáo trên toàn quốc, đặc biệt nổi bật là SVCG các vùng như
+                            Thủ
+                            Đức (TP.HCM), Bùi Chu (Nam Định), Xuân Lộc (Đồng Nai).
+                        </p>
+                        <div class="grid grid-cols-3 gap-2 text-center">
+                            <div class="bg-faith-bg/50 p-2 rounded">
+                                <div class="text-lg font-bold text-faith-primary">3.000+</div>
+                                <div class="text-xs">SV dự lễ khai giảng</div>
+                            </div>
+                            <div class="bg-faith-bg/50 p-2 rounded">
+                                <div class="text-lg font-bold text-faith-primary">27</div>
+                                <div class="text-xs">Giáo phận</div>
+                            </div>
+                            <div class="bg-faith-bg/50 p-2 rounded">
+                                <div class="text-lg font-bold text-faith-primary">50+</div>
+                                <div class="text-xs">Năm hoạt động</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detailed Activities -->
+                <h3 id="section-activities" class="text-2xl font-serif font-bold text-faith-accent mb-6">Các Hoạt Động
+                    Mục Vụ Chính</h3>
+
+                <div class="space-y-4 mb-10">
+                    <!-- Activity 1 -->
+                    <div class="bg-white p-5 rounded-lg border border-faith-light flex gap-4">
+                        <div
+                            class="w-10 h-10 bg-faith-primary text-white rounded flex items-center justify-center font-bold shrink-0">
+                            1</div>
+                        <div>
+                            <h4 class="font-bold text-faith-primary mb-1">Định Hướng Ơn Gọi</h4>
+                            <p class="text-sm">Các buổi tĩnh tâm, hội thảo giúp sinh viên phân định ơn gọi – dâng hiến
+                                hay
+                                giáo dân – qua phương pháp linh thao I-nhã.</p>
+                        </div>
+                    </div>
+
+                    <!-- Activity 2 -->
+                    <div class="bg-white p-5 rounded-lg border border-faith-light flex gap-4">
+                        <div
+                            class="w-10 h-10 bg-faith-primary text-white rounded flex items-center justify-center font-bold shrink-0">
+                            2</div>
+                        <div>
+                            <h4 class="font-bold text-faith-primary mb-1">Huấn Luyện Nhân Bản</h4>
+                            <p class="text-sm">Chương trình 4 chiều: Trí dục (học thuật), Đức dục (đạo đức), Thể dục
+                                (sức
+                                khỏe), Thần dục (thiêng liêng) – dựa trên mô hình Ratio Studiorum của Dòng Tên.</p>
+                        </div>
+                    </div>
+
+                    <!-- Activity 3 -->
+                    <div class="bg-white p-5 rounded-lg border border-faith-light flex gap-4">
+                        <div
+                            class="w-10 h-10 bg-faith-primary text-white rounded flex items-center justify-center font-bold shrink-0">
+                            3</div>
+                        <div>
+                            <h4 class="font-bold text-faith-primary mb-1">Học Hỏi Thánh Kinh & Giáo Lý</h4>
+                            <p class="text-sm">Các buổi chia sẻ Lời Chúa hàng tuần, học hỏi Giáo lý Hội Thánh Công giáo,
+                                và
+                                các khóa thần học cơ bản cho giáo dân.</p>
+                        </div>
+                    </div>
+
+                    <!-- Activity 4 -->
+                    <div class="bg-white p-5 rounded-lg border border-faith-light flex gap-4">
+                        <div
+                            class="w-10 h-10 bg-faith-primary text-white rounded flex items-center justify-center font-bold shrink-0">
+                            4</div>
+                        <div>
+                            <h4 class="font-bold text-faith-primary mb-1">Phục Vụ Cộng Đồng</h4>
+                            <p class="text-sm">Hoạt động thiện nguyện, thăm viếng người nghèo, dạy học tình thương, các
+                                chương trình mùa hè xanh và tiếp sức mùa thi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jesuit Spirituality -->
+                <div class="bg-faith-accent text-white p-8 rounded-lg mb-10">
+                    <h3 id="section-ignatian" class="text-xl font-bold mb-4 text-center">Linh Đạo I-nhã Trong Mục Vụ Học
+                        Thuật</h3>
+                    <p class="text-white/90 text-center mb-6 max-w-2xl mx-auto">
+                        Dòng Tên (<em>Society of Jesus</em>) với linh đạo Thánh I-nhã Loyola đặc biệt phù hợp cho mục vụ
+                        trí
+                        thức, nhấn mạnh <em>discernment</em> (phân định) và <em>magis</em> (hướng tới điều cao cả hơn).
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="bg-white/10 p-4 rounded text-center">
+                            <div class="text-2xl mb-2">🔥</div>
+                            <h4 class="font-bold text-faith-secondary mb-2">AMDG</h4>
+                            <p class="text-xs text-white/80"><em>Ad Majorem Dei Gloriam</em> – Tất cả cho vinh quang
+                                Thiên
+                                Chúa, kể cả học thuật</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded text-center">
+                            <div class="text-2xl mb-2">🧭</div>
+                            <h4 class="font-bold text-faith-secondary mb-2">Phân Định</h4>
+                            <p class="text-xs text-white/80">Linh Thao 30 ngày giúp sinh viên nhận ra ý Chúa trong mọi
+                                quyết
+                                định cuộc sống</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded text-center">
+                            <div class="text-2xl mb-2">⬆️</div>
+                            <h4 class="font-bold text-faith-secondary mb-2">Magis</h4>
+                            <p class="text-xs text-white/80">Không bằng lòng với "đủ rồi" – luôn vươn tới xuất sắc để
+                                phục
+                                vụ tốt hơn</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Regional SVCG -->
+                <div class="bg-white p-6 rounded-lg border border-faith-light mb-10">
+                    <h3 id="section-regional" class="text-xl font-serif font-bold text-faith-accent mb-4">SVCG Các Vùng
+                        Tiêu Biểu</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="border border-faith-light rounded p-4">
+                            <h4 class="font-bold text-faith-primary mb-2">SVCG Thủ Đức</h4>
+                            <p class="text-xs text-gray-600 mb-2">TP. Hồ Chí Minh</p>
+                            <p class="text-sm">Đồng hành bởi Dòng Tên tại Học viện Thánh Giuse. Quy mô lớn nhất cả nước
+                                với
+                                các hoạt động tĩnh tâm, học hỏi và phục vụ.</p>
+                        </div>
+                        <div class="border border-faith-light rounded p-4">
+                            <h4 class="font-bold text-faith-primary mb-2">SVCG Bùi Chu</h4>
+                            <p class="text-xs text-gray-600 mb-2">Nam Định</p>
+                            <p class="text-sm">Mạng lưới sinh viên từ giáo phận Bùi Chu học tập tại Hà Nội và các tỉnh
+                                phía
+                                Bắc, duy trì đức tin xa quê.</p>
+                        </div>
+                        <div class="border border-faith-light rounded p-4">
+                            <h4 class="font-bold text-faith-primary mb-2">SVCG Xuân Lộc</h4>
+                            <p class="text-xs text-gray-600 mb-2">Đồng Nai</p>
+                            <p class="text-sm">Giáo phận có số giáo dân đông nhất Việt Nam, với phong trào sinh viên
+                                năng
+                                động và nhiều hoạt động bác ái.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quote -->
+                <blockquote class="mb-10">
+                    "Người trẻ cần được đồng hành, không phải bị phán xét. Họ cần những người đi cùng, không phải những
+                    người chỉ tay chỉ trích."
+                    <footer class="text-sm mt-2 not-italic text-faith-primary">— Đức Giáo hoàng Phanxicô, <em>Christus
+                            Vivit</em>, số 242</footer>
+                </blockquote>
+
+                <!-- References Section -->
+                <section id="section-references" class="references-section mt-12">
+                    <h3 class="text-xl font-serif font-bold text-faith-primary mb-6">Tài liệu tham khảo</h3>
+                    <div class="space-y-3">
+                        <p class="apa-reference">
+                            Hội đồng Giám mục Việt Nam [HĐGMVN]. (2023). <em>Thư Mục vụ năm 2023: Đồng hành với Người
+                                trẻ</em>. Hà Nội.
+                        </p>
+                        <p class="apa-reference">
+                            Phanxicô. (2019). <em>Christus Vivit</em> [Tông huấn Hậu Thượng Hội đồng Giám mục về Người
+                            trẻ].
+                            Vatican: Libreria Editrice Vaticana.
+                        </p>
+                        <p class="apa-reference">
+                            Sinh viên Công giáo Thủ Đức. (2024). <em>Báo cáo hoạt động SVCG 2024</em>. TP. Hồ Chí Minh.
+                        </p>
+                        <p class="apa-reference">
+                            Tỉnh Dòng Tên Việt Nam. (2024). <em>Linh đạo I-nhã và Mục vụ Giới trẻ</em>. Truy cập từ
+                            https://dongten.net/
+                        </p>
+                    </div>
+                </section>
+
+                <div class="mt-12 flex justify-between">
+                    <a href="boi-canh.html"
+                        class="inline-flex items-center px-6 py-3 border border-gray-300 shadow-sm text-base font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 transition">
+                        ← Quay lại
+                    </a>
+                    <a href="chung-ta.html"
+                        class="group inline-flex items-center px-6 py-3 border border-faith-primary text-base font-medium rounded-md text-faith-primary bg-white hover:bg-faith-primary hover:text-white transition">
+                        Tiếp theo: Sống & Làm Chứng
+                        <svg class="ml-2 w-5 h-5 group-hover:translate-x-1 transition" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-faith-light py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="mb-4">
+                <span class="text-xl font-serif font-bold text-faith-primary">Đức Tin & Trí Tuệ</span>
+            </div>
+            <p class="text-xs text-gray-400">© 2026 Sống và làm chứng Đức tin trong môi trường học thuật.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
